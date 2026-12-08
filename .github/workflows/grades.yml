@@ -7,7 +7,8 @@ on:
       - main
 
   schedule:
-    - cron: "20 1 * * *"
+    # Set time off from large times so it runs faster hopefully
+    - cron: "23 0 * * *"
       timezone: "America/Los_Angeles"
 
   workflow_dispatch:
